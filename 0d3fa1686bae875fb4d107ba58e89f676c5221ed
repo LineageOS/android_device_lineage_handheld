@@ -16,6 +16,24 @@
       "message": "Can you just pick https://review.lineageos.org/c/LineageOS/android_hardware_amlogic/+/523894 ?",
       "revId": "0d3fa1686bae875fb4d107ba58e89f676c5221ed",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e863edad_eb555e99",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29242
+      },
+      "writtenOn": "2026-12-24T13:59:10Z",
+      "side": 1,
+      "message": "Sure, later today.",
+      "parentUuid": "96468449_43342c83",
+      "revId": "0d3fa1686bae875fb4d107ba58e89f676c5221ed",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
