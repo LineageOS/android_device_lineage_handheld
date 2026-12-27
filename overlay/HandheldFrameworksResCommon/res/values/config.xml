@@ -6,7 +6,9 @@
 -->
 <resources>
     <!-- If this is true, the screen will come on when you unplug usb/power/whatever. -->
-    <bool name="config_unplugTurnsOnScreen">true</bool>
+    <bool name="config_unplugTurnsOnScreen" product="default">true</bool>
+    <bool name="config_unplugTurnsOnScreen" product="clamshell">false</bool>
+    <bool name="config_unplugTurnsOnScreen" product="dualscreen">false</bool>
 
     <!-- Indicate whether closing the lid causes the device to go to sleep and opening
          it causes the device to wake up.
