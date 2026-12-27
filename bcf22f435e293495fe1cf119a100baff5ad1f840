@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3aabb1e_db2cae9c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-27T23:00:52Z",
+      "side": 1,
+      "message": "I couldn\u0027t get protected buffers to work anyway",
+      "revId": "bcf22f435e293495fe1cf119a100baff5ad1f840",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
